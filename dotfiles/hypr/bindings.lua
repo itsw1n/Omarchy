@@ -18,3 +18,6 @@ o.bind("SUPER + ALT + SHIFT + P", "Bring back from TV", "~/.config/hypr/scripts/
 -- Next wallpaper.
 hl.unbind("SUPER + CTRL + SPACE")
 o.bind("SUPER + CTRL + SPACE", "Next wallpaper", "omarchy-theme-bg-next")
+
+-- Spectra Arch Control Hub.
+o.bind("SUPER + SHIFT + H", "Arch Control Hub", "omarchy-shell spectra.hub toggle")
