@@ -20,8 +20,8 @@
           "type": "command"
         },
         {
-          "format": "ddd d  |  HH:mm",
-          "id": "omarchy.clock"
+          "id": "omarchy.clock",
+          "format": "ddd d MMM h:mm AP"
         },
         {
           "id": "omarchy.system-update",
