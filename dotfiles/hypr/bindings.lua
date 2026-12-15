@@ -21,3 +21,10 @@ o.bind("SUPER + CTRL + SPACE", "Next wallpaper", "omarchy-theme-bg-next")
 
 -- Spectra Arch Control Hub.
 o.bind("SUPER + SHIFT + H", "Arch Control Hub", "omarchy-shell spectra.hub toggle")
+
+-- Remove Google Photos (SUPER+SHIFT+P) from the Omarchy defaults.
+hl.unbind("SUPER + SHIFT + P")
+
+-- Toggle split works in both layouts: dwindle toggles a split, scrolling expels/consumes a column.
+hl.unbind("SUPER + J")
+o.bind("SUPER + J", "Toggle window split", "~/.config/hypr/scripts/toggle-split.sh")

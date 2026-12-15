@@ -48,3 +48,10 @@
 --     column_width = 0.97,
 --   },
 -- })
+
+-- Always use the horizontal side-scrolling window strip instead of dwindle splits.
+hl.config({
+  general = {
+    layout = "scrolling",
+  },
+})
