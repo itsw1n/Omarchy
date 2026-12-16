@@ -28,3 +28,6 @@ hl.unbind("SUPER + SHIFT + P")
 -- Toggle split works in both layouts: dwindle toggles a split, scrolling expels/consumes a column.
 hl.unbind("SUPER + J")
 o.bind("SUPER + J", "Toggle window split", "~/.config/hypr/scripts/toggle-split.sh")
+
+-- Toggle a one-column focus view in the scrolling layout.
+o.bind("SUPER + SHIFT + J", "Toggle scrolling focus view", "~/.config/hypr/scripts/toggle-focus.sh")
